@@ -13,7 +13,7 @@
 |---|--------|------|--------|--------|
 | 1 | `module-1-titanic` | EDA + бинарная классификация | ✅ Готово | [Открыть](./module-1-titanic/) |
 | 2 | `module-2-house-prices` | Предобработка + регрессия | ✅ Готово | [Открыть](./module-2-house-prices/) |
-| 3 | `module-3-churn` | Ансамблевые методы | ⬜ В работе | [Открыть](./module-3-churn/) |
+| 3 | `module-3-churn` | Ансамблевые методы | ✅ Готово | [Открыть](./module-3-churn/) |
 
 ## 📊 Сводная таблица результатов
 
@@ -21,4 +21,4 @@
 |--------|---------|---------------|------------------|------------|
 | 1 | Titanic | Logistic Regression | ROC-AUC = 0.8486 | 2026-12-15 |
 | 2 | House Prices | Lasso | R² = 0.9103 | 2026-12-15 |
-| 3 | Telco Customer Churn | — | — | — |
+| 3 | Telco Customer Churn | LightGBM (Optuna) | ROC-AUC = 0.8460 | 2026-12-15 |
